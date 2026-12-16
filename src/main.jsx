@@ -46,8 +46,8 @@ const services = [
   },
   {
     title: "Party Makeup",
-    description: "Make every celebration special",
-    image: localImage("WhatsApp Image 2026-12-16 at 3.03.21 PM (2).jpeg"),
+    description: "A polished look for every celebration",
+    image: localImage("WhatsApp Image 2026-12-16 at 3.03.20 PM.jpeg"),
     icon: <Sparkles />
   },
   {
