@@ -12,7 +12,6 @@ import {
   Sparkles,
   Heart,
   Flower2,
-  MapPin,
   Award,
   BadgeCheck,
   Phone,
@@ -142,8 +141,6 @@ function App() {
             </a>
           ))}
 
-          <span className="nav-location"><MapPin size={14} /> Newasa, Ahilyanagar</span>
-
           <a
             className="nav-book"
             href={whatsappLink("Hi Shraddha, I want to book an appointment.")}
@@ -169,7 +166,7 @@ function App() {
         <div className="hero-content">
 
           <p className="hero-label">
-            MAKEUP ARTIST · NEWASA, AHILYANAGAR
+            BOOKINGS ACCEPTED ACROSS MAHARASHTRA
           </p>
 
           <h1>Your day,<br /><span>your glow.</span></h1>
@@ -185,7 +182,7 @@ function App() {
           <div className="hero-actions">
             <a
               className="primary-button"
-              href={whatsappLink("Hi Shraddha, I would like to enquire about makeup. My event date is: ____. My location is: ____.")}
+              href={whatsappLink("Hi Shraddha, I would like to enquire about makeup. My event date is: ____. My city/district is: ____.")}
               target="_blank"
               rel="noreferrer"
             >
@@ -201,9 +198,7 @@ function App() {
 
           <div className="hero-proof"><Award size={16} /><span>Award recognised</span><i /> <BadgeCheck size={16} /><span>Professionally trained</span></div>
 
-          <a className="hero-location" href="https://maps.google.com/?q=Newasa%2C+Ahilyanagar" target="_blank" rel="noreferrer">
-            <MapPin size={15} /> Serving Newasa & nearby areas
-          </a>
+          <div className="hero-location"><BadgeCheck size={15} /> Accepting bookings across Maharashtra</div>
 
         </div>
 
@@ -212,7 +207,7 @@ function App() {
       <section className="trust-strip" aria-label="Business highlights">
         <div><Award /><span><b>Award recognised</b><small>Work worth celebrating</small></span></div>
         <div><BadgeCheck /><span><b>Makeup · Hair · Skin</b><small>Professional training</small></span></div>
-        <div><MapPin /><span><b>Newasa, Ahilyanagar</b><small>Local appointments</small></span></div>
+        <div><BadgeCheck /><span><b>Across Maharashtra</b><small>Enquire from your city</small></span></div>
       </section>
 
 
@@ -232,7 +227,7 @@ function App() {
           <p className="section-subtitle">MEET YOUR MAKEUP ARTIST</p>
           <h2>Beauty that still feels <span>like you.</span></h2>
           <p className="about-description">
-            I’m Shraddha, a makeup artist based in Newasa. I love creating thoughtful bridal, occasion and hair looks that complement you—not cover you up.
+            I’m Shraddha, a makeup artist welcoming bookings from across Maharashtra. I love creating thoughtful bridal, occasion and hair looks that complement you—not cover you up.
           </p>
           <p className="about-local">तुमचा लुक, तुमची पसंती—प्रत्येक गोष्ट आधी बोलून आणि ठरवून.</p>
           <a className="text-link" href={whatsappLink("Hi Shraddha, I would like to discuss a look for my event.")} target="_blank" rel="noreferrer">
@@ -313,9 +308,9 @@ function App() {
         <div>
           <p className="section-subtitle">YOUR DATE, YOUR LOOK</p>
           <h2>Planning a special day?</h2>
-          <p>Share your event date and location—get a quick reply on availability.</p>
+          <p>Share your event date and city or district—get a quick reply on availability.</p>
         </div>
-        <a className="quote-cta" href={whatsappLink("Hi Shraddha, please check availability for my event. Date: ____. Location: ____.")} target="_blank" rel="noreferrer">
+        <a className="quote-cta" href={whatsappLink("Hi Shraddha, please check availability for my event. Date: ____. City/district: ____.")} target="_blank" rel="noreferrer">
           Check availability <ArrowUpRight size={17} />
         </a>
       </section>
@@ -398,7 +393,7 @@ function App() {
           <p>Just send a WhatsApp message to get started.</p>
         </div>
         <div className="booking-steps">
-          <article><span>01</span><div><h3>Tell me about your event</h3><p>Share the date, location and the look you have in mind.</p></div></article>
+          <article><span>01</span><div><h3>Tell me about your event</h3><p>Share the date, city or district and the look you have in mind.</p></div></article>
           <article><span>02</span><div><h3>Discuss your look</h3><p>We’ll talk through your occasion, outfit and makeup preferences.</p></div></article>
           <article><span>03</span><div><h3>Confirm your appointment</h3><p>Check availability and booking details directly with Shraddha.</p></div></article>
         </div>
@@ -417,7 +412,7 @@ function App() {
         </h2>
 
         <p>
-          Bridal · Engagement · Party · Hair styling<br />Newasa, Ahilyanagar & nearby areas
+          Bridal · Engagement · Party · Hair styling<br />Bookings accepted across Maharashtra
         </p>
 
         <div className="contact-actions">
@@ -449,7 +444,7 @@ function App() {
           </span>
         </a>
 
-        <p>Makeup · Hair · Skin | Newasa, Ahilyanagar</p>
+        <p>Makeup · Hair · Skin | Serving all of Maharashtra</p>
 
         <div className="footer-links">
           <a href="#home">Home</a>
@@ -482,7 +477,7 @@ function App() {
 
       <div className="mobile-booking-bar">
         <a className="mobile-call" href="tel:+918010698451"><Phone size={18} /> Call</a>
-        <a className="mobile-whatsapp" href={whatsappLink("Hi Shraddha, please check availability for my event. Date: ____. Location: ____.")} target="_blank" rel="noreferrer">
+        <a className="mobile-whatsapp" href={whatsappLink("Hi Shraddha, please check availability for my event. Date: ____. City/district: ____.")} target="_blank" rel="noreferrer">
           <MessageCircle size={18} /> Book on WhatsApp
         </a>
       </div>
